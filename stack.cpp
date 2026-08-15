@@ -2,8 +2,6 @@
 #define nl cout<<endl; 
 #define rr s,&i,&top
 using namespace std;
-// struct arr {int val,x,y,z; };
-// int create(
 
 void push(int *s,int *i,int *top,int v){
     s[(*i)]=v;
@@ -11,13 +9,9 @@ void push(int *s,int *i,int *top,int v){
     
 }
 void pop(int *s,int *i,int *top){
-    // s[(*i)]=v;
     (*i)--;
-    
 }
 void peek(int *s,int *i,int *top){
-    // s[(*i)]=v;
-    // (*i)--;
     cout<<s[(*i)-1]<<endl;
 }
 void isEmpty(int *s,int *i,int *top){
