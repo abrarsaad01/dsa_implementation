@@ -1,6 +1,5 @@
 #include<iostream>
 #define nl cout<<endl; 
-// #define rr s,&i,&top
 using namespace std;
 
 int main(){
